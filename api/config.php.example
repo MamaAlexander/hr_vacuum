@@ -1,0 +1,13 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'host' => '147.45.177.3',
+    'port' => 5432,
+    'database' => 'hr_vacuum',
+    'username' => 'hr_app',
+    'password' => 'replace-with-strong-password',
+    'sslmode' => 'prefer',
+    'app_key' => 'replace-with-32-byte-secret',
+];

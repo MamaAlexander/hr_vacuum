@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --text: #4d5664;
+  --text-h: #132033;
+  --muted: #7f8997;
+  --bg: #f4efe7;
+  --panel: rgba(255, 251, 247, 0.82);
+  --card: #f9f1e7;
+  --chip: #fff7ef;
+  --border: rgba(19, 32, 51, 0.1);
+  --input-border: rgba(19, 32, 51, 0.14);
+  --input-bg: rgba(255, 255, 255, 0.74);
+  --code-bg: #f2e6d8;
+  --accent: #d64e2f;
+  --accent-soft: rgba(214, 78, 47, 0.14);
+  --shadow: 0 24px 60px rgba(64, 46, 30, 0.12);
+
+  --sans: 'Manrope', 'Segoe UI', sans-serif;
+  --heading: 'Manrope', 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', Consolas, monospace;
+
+  font: 17px/1.5 var(--sans);
+  letter-spacing: 0.01em;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(214, 78, 47, 0.1), transparent 28%),
+    radial-gradient(circle at top right, rgba(18, 98, 125, 0.08), transparent 24%),
+    linear-gradient(180deg, #efe7db 0%, #f7f2eb 45%, #f2ece4 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  min-height: 100svh;
+}
+
+body,
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  color: var(--text-h);
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 5vw, 4.8rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  max-width: 11ch;
+}
+
+h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  border: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+code {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 10px;
+  color: var(--text-h);
+  background: var(--code-bg);
+  padding: 6px 8px;
+}
